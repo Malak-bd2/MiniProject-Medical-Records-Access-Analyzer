@@ -78,19 +78,16 @@ MiniProject-Medical-Records-Access-Analyzer/
 
 ### Running the Program
 
-Open a terminal in the project directory, then navigate to the `data` folder:
-
-```bash
-cd data
-```
+Open a terminal in the main project directory .
 
 Run the main Python program:
 
 ```bash
-python ../src/main.py
+python src/main.py
 ```
 
-This execution command assumes that the input CSV file is located in the `data` directory and that the program uses relative file paths as currently implemented.
+The program reads the input file from the `data` directory, analyzes the access logs, displays suspicious activities, and exports the results to `data/access_alerts.csv`.
+
 
 ## 7. Input and Output
 
