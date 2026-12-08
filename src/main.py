@@ -9,7 +9,7 @@ from display import display_alerts
 # 1. READ ACCESS LOGS
 # ==========================================
 
-with open("access_logs.csv", "r", encoding="utf-8") as file:
+with open("data/access_logs.csv", "r", encoding="utf-8") as file:
     reader = csv.DictReader(file)
     logs = list(reader)
 
